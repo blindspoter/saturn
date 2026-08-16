@@ -1,3 +1,5 @@
+
+
 SATURN
 ======
 
@@ -9,17 +11,17 @@ SATURN
 saturn
 │
 ├── saturn               -->组件名称
-│   ├── controllers      -->组件主要业务逻辑
-│   ├── models           -->数据模型及数据库交互
-│   ├── settings         -->组件设置项常量等信息
-│   ├── utils            -->工具集模块
-│   ├── libs             -->第三方模块或工具集
-│   │   ├── db
-│   │   └── logger
-│   ├── api              -->组件接口层
-│   │   ├── v1           -->http接口
-│   │   └── rpc          -->rpc接口
-│   └── app.py
+│   ├── controllers      -->组件主要业务逻辑
+│   ├── models           -->数据模型及数据库交互
+│   ├── settings         -->组件设置项常量等信息
+│   ├── utils            -->工具集模块
+│   ├── libs             -->第三方模块或工具集
+│   │   ├── db
+│   │   └── logger
+│   ├── api              -->组件接口层
+│   │   ├── v1           -->http接口
+│   │   └── rpc          -->rpc接口
+│   └── app.py
 ├── manage.py
 ├── setup.py
 │
@@ -41,7 +43,7 @@ saturn
 ### 安装全局依赖
 
 - [Python 2.7](https://www.python.org/downloads/release/python-279/): `brew install python`
-- [Upgrate](https://pip.pypa.io/): `pip install -U setuptools pip`
+- [Upgrade](https://pip.pypa.io/): `pip install -U setuptools pip`
 - [Virtualenv](https://virtualenv.pypa.io): `pip install -U virtualenv`
 - [MySQL](https://mariadb.com): `brew install mariadb`
 
